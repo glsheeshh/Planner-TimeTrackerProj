@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Space Card Planner</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container planner-container py-5">
+        <h1 class="text-center planner-title mb-5 p-3">WEEKLY PLANNING & TIME TRACKING</h1>
+        
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            
+            <div class="col">
+                <div class="card space-card h-100">
+                    <div class="card-header day-header text-center">
+                        <h4 class="mb-0">Monday</h4>
+                    </div>
+                    <ul class="list-group list-group-flush time-slots">
+                        <li class="list-group-item time-slot-card">
+                            <span class="time-label">6:30 AM</span>
+                            <span class="task-input">Wake up</span>
+                        </li>
+                        <li class="list-group-item time-slot-card">
+                            <span class="time-label">6:30 - 7 AM</span>
+                            <span class="task-input">Practice good hygiene, Get dressed and Fixing my things</span>
+                        </li>
+                        <li class="list-group-item time-slot-card">
+                            <span class="time-label">7:30</span>
+                            <span class="task-input">Going to school and Class time</span>
+                        </li>
+                        <li class="list-group-item time-slot-card">
+                            <span class="time-label">7:30 - 12 AM</span>
+                            <span class="task-input">Lunch time</span>
+                        </li>
+                        <li class="list-group-item time-slot-card">
+                            <span class="time-label">1 - 4:30 PM</span>
+                            <span class="task-input">Class time and Going home</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="card-footer-actions d-flex justify-content-center py-3">
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#mondayModal">
+                            View
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card space-card h-100">
+                    <div class="card-header day-header text-center">
+                        <h4 class="mb-0">Tuesday</h4>
+                    </div>
+                    <ul class="list-group list-group-flush time-slots">
+                        <li class="list-group-item time-slot-card"><span class="time-label">6:30 AM</span><span class="task-input">Wake up</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">6:30 - 7 AM</span><span class="task-input">Hygiene & Clothes</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7:30</span><span class="task-input">School & Class</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7:30 - 12 AM</span><span class="task-input">Lunch time</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">1 - 4:30 PM</span><span class="task-input">Class & Going home</span></li>
+                    </ul>
+                    
+                    <div class="card-footer-actions d-flex justify-content-center py-3">
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#tuesdayModal">
+                            View
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card space-card h-100">
+                    <div class="card-header day-header text-center">
+                        <h4 class="mb-0">Wednesday</h4>
+                    </div>
+                    <ul class="list-group list-group-flush time-slots">
+                        <li class="list-group-item time-slot-card"><span class="time-label">6:30 AM</span><span class="task-input">Wake up</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">6:30 - 7 AM</span><span class="task-input">Hygiene & Clothes</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7:30</span><span class="task-input">School & Class</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7:30 - 12 AM</span><span class="task-input">Lunch time</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">1 - 4:30 PM</span><span class="task-input">Class & Going home</span></li>
+                    </ul>
+                    
+                    <div class="card-footer-actions d-flex justify-content-center py-3">
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#wednesdayModal">
+                            View
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card space-card h-100">
+                    <div class="card-header day-header text-center">
+                        <h4 class="mb-0">Thursday</h4>
+                    </div>
+                    <ul class="list-group list-group-flush time-slots">
+                        <li class="list-group-item time-slot-card"><span class="time-label">6:30 AM</span><span class="task-input">Wake up</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">6:30 - 7 AM</span><span class="task-input">Hygiene & Clothes</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7:30</span><span class="task-input">School & Class</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7:30 - 12 AM</span><span class="task-input">Lunch time</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">1 - 4:30 PM</span><span class="task-input">Class & Going home</span></li>
+                    </ul>
+                    
+                    <div class="card-footer-actions d-flex justify-content-center py-3">
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#thursdayModal">
+                            View
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card space-card h-100">
+                    <div class="card-header day-header text-center">
+                        <h4 class="mb-0">Friday</h4>
+                    </div>
+                    <ul class="list-group list-group-flush time-slots">
+                        <li class="list-group-item time-slot-card"><span class="time-label">6:30 AM</span><span class="task-input">Wake up</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">6:30 - 7 AM</span><span class="task-input">Hygiene & Clothes</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7:30</span><span class="task-input">School & Class</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7:30 - 12 AM</span><span class="task-input">Lunch time</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">1 - 4:30 PM</span><span class="task-input">Class & Going home</span></li>
+                    </ul>
+                    
+                    <div class="card-footer-actions d-flex justify-content-center py-3">
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#fridayModal">
+                            View
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card space-card h-100">
+                    <div class="card-header day-header text-center">
+                        <h4 class="mb-0">Saturday</h4>
+                    </div>
+                    <ul class="list-group list-group-flush time-slots">
+                        <li class="list-group-item time-slot-card"><span class="time-label">6 AM</span><span class="task-input">Sleeping</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7 - 8 AM</span><span class="task-input">Wake up, Fixing my bed & Hygiene</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">8 - 9 AM</span><span class="task-input">Breakfast</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">9 - 10 AM</span><span class="task-input">Cleaning housework and helping my grandmother</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">11 - 12 PM</span><span class="task-input">Luch time</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">1 - 2 PM</span><span class="task-input">Rest and sleep</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">2 - 3 PM</span><span class="task-input">Bonding and Playing with my friends</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">4 - 5 PM</span><span class="task-input">Going home and Rest</span></li>
+                    </ul>
+                    
+                    <div class="card-footer-actions d-flex justify-content-center py-3">
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#saturdayModal">
+                            View
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card space-card h-100">
+                    <div class="card-header day-header text-center">
+                        <h4 class="mb-0">Sunday</h4>
+                    </div>
+                    <ul class="list-group list-group-flush time-slots">
+                        <li class="list-group-item time-slot-card"><span class="time-label">6 AM</span><span class="task-input">Sleeping</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">7 - 8 AM</span><span class="task-input">Wake up, Fixing my bed & Hygiene</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">8 - 9 AM</span><span class="task-input">Breakfast</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">9 - 10 AM</span><span class="task-input">Cleaning housework and helping my grandmother</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">11 - 12 PM</span><span class="task-input">Luch time</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">1 - 2 PM</span><span class="task-input">Rest and sleep</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">2 - 3 PM</span><span class="task-input">Bonding and Playing with my friends</span></li>
+                        <li class="list-group-item time-slot-card"><span class="time-label">4 - 5 PM</span><span class="task-input">Going home and Rest</span></li>
+                    </ul>
+                    
+                    <div class="card-footer-actions d-flex justify-content-center py-3">
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sundayModal">
+                            View
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="footer-text text-center mt-5">
+            Geralee Sentuelo 3 - B
+        </div>
+    </div>
+
+    <div class="modal fade" id="mondayModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="mondayModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="mondayModalLabel">Monday Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/1.jpg" class="img-fluid rounded" alt="Monday Schedule">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="tuesdayModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="tuesdayModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tuesdayModalLabel">Tuesday Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/2.jpg" class="img-fluid rounded" alt="Tuesday Schedule">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="wednesdayModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="wednesdayModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="wednesdayModalLabel">Wednesday Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/3.jpg" class="img-fluid rounded" alt="Wednesday Schedule">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="thursdayModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="thursdayModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="thursdayModalLabel">Thursday Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/4.jpg" class="img-fluid rounded" alt="Thursday Schedule">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="fridayModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="fridayModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="fridayModalLabel">Friday Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/5.jpg" class="img-fluid rounded" alt="Friday Schedule">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="saturdayModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="saturdayModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="saturdayModalLabel">Saturday Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/6.jpg" class="img-fluid rounded" alt="Saturday Schedule">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="sundayModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="sundayModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="sundayModalLabel">Sunday Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/7.jpg" class="img-fluid rounded" alt="Sunday Schedule">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
